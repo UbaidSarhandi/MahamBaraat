@@ -6,24 +6,37 @@
 <title>Barat · Maham & Shaheer · Istaqbal</title>
 <meta name="claude:search" content="A desi wedding invitation for a Barat in Karachi on 31 December 2026. At a lit sandstone archway, guests tap a rolled red carpet; it unrolls toward them while rose petals shower down to welcome the baraat, then the names appear, with soft sitar music. Sandstone, crimson and gold.">
 <meta name="theme-color" content="#EBDCC4">
-<link rel="artifact-thumbnail" href="https://ubaidsarhandi.github.io/MahamBaraat/thumb.png">
+<link rel="artifact-thumbnail" href="thumb.png">
 <meta name="description" content="You are warmly invited to the Barat of Maham Wajid &amp; Syed Mohammad Shaheer, Thursday 31 December 2026, Royal Chalet Banquet, Karachi.">
 <meta property="og:title" content="Barat Invitation · Maham &amp; Shaheer">
 <meta property="og:description" content="Thursday, 31 December 2026 · Royal Chalet Banquet, Gulistan-e-Johar, Karachi">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ubaidsarhandi.github.io/MahamBaraat/">
+<meta property="og:site_name" content="Maham &amp; Shaheer">
 <meta property="og:image" content="https://ubaidsarhandi.github.io/MahamBaraat/thumb.png">
+<meta property="og:image:secure_url" content="https://ubaidsarhandi.github.io/MahamBaraat/thumb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A red carpet leading to a lit archway reading Khush Aamdeed, Maham &amp; Shaheer, Barat 31.12.2026">
+<meta name="twitter:image" content="https://ubaidsarhandi.github.io/MahamBaraat/thumb.png">
+<link rel="canonical" href="https://ubaidsarhandi.github.io/MahamBaraat/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 /* VOICE warm, welcoming | IDEA the istaqbal: red carpet and phoolon ki barish for the arriving baraat | PICTURE a crimson carpet unrolling from a lit arch, petals falling | COLOUR sandstone, crimson, gold | TYPE Pinyon Script + Cormorant Garamond + Jost */
+html{background:#EBDCC4}
 :root{--fl1:#A3203A;--fl2:#E8798C;--fl3:#FFE9EE;--leaf:#6F7F45}
 
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bgGrad);color:var(--ink);font:var(--bw,400) var(--bs,16px)/1.65 var(--body);text-align:center;overflow-x:clip;padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:none;color:var(--ink);font:var(--bw,400) var(--bs,16px)/1.65 var(--body);text-align:center;overflow-x:clip;padding-top:env(safe-area-inset-top,0px)}
 body.locked{overflow:hidden;height:100vh}
+body::before{content:"";position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;background:var(--bgGrad);pointer-events:none}
+.tp{position:fixed;z-index:90;width:10px;height:13px;margin:-6px 0 0 -5px;border-radius:70% 0 70% 0;pointer-events:none;animation:tp 1s cubic-bezier(.2,.7,.4,1) forwards}
+@keyframes tp{0%{transform:translate(0,0) rotate(0) scale(.5);opacity:1}60%{opacity:1}100%{transform:translate(var(--x),calc(var(--y) + 46px)) rotate(var(--r)) scale(1);opacity:0}}
 h1,h2,h3,p{margin:0;font-weight:inherit}
 .disp{font-family:var(--disp);font-weight:var(--dw,400);line-height:1.15}
 .nm{font-family:var(--names);font-weight:var(--nw,400);font-style:var(--ns,normal);line-height:1.15;text-wrap:balance}
@@ -35,10 +48,10 @@ h1,h2,h3,p{margin:0;font-weight:inherit}
 section{position:relative;z-index:2;padding:52px 24px;max-width:560px;margin:0 auto}
 .dv{margin:18px auto;width:210px;color:var(--line)}.dv svg{display:block;width:100%;height:auto}
 :root{--sw:clamp(34px,8vw,84px)}
-.side{position:fixed;top:0;height:100%;width:var(--sw);z-index:1;pointer-events:none;overflow:visible}
+.side{position:fixed;top:0;height:100vh;height:100lvh;width:var(--sw);z-index:1;pointer-events:none;overflow:visible}
 .side.l{left:12px}.side.r{right:12px;transform:scaleX(-1)}
 section{padding-inline:max(24px,calc(var(--sw) + 16px))}
-.frame{position:fixed;inset:8px;border:1px solid var(--line);opacity:.6;pointer-events:none;z-index:1}
+.frame{position:fixed;top:8px;left:8px;right:8px;height:calc(100vh - 16px);height:calc(100dvh - 16px);border:1px solid var(--line);opacity:.6;pointer-events:none;z-index:1}
 .corner{position:fixed;width:56px;height:56px;z-index:1;pointer-events:none;color:var(--line)}
 .c1{top:8px;left:8px}.c2{top:8px;right:8px;transform:scaleX(-1)}.c3{bottom:8px;left:8px;transform:scaleY(-1)}.c4{bottom:8px;right:8px;transform:scale(-1,-1)}
 #gate{position:fixed;inset:0;z-index:60;transition:opacity 1s ease,transform 1.2s ease}
@@ -396,7 +409,7 @@ var ADDRESS = "Royal Chalet Banquet, Block 12, Gulistan-e-Johar, Karachi, Pakist
   document.addEventListener("visibilitychange",function(){if(!CFG.eq)return;if(document.hidden&&playing){pauseMusic();playMusic._resume=true;}else if(!document.hidden&&playMusic._resume){playMusic._resume=false;playMusic();}});
   function playMusic(){
     try{
-      if(AUDIO_SRC){if(!audioEl){audioEl=new Audio(AUDIO_SRC);audioEl.loop=true;audioEl.volume=.5;}audioEl.play();}
+      if(AUDIO_SRC){if(!audioEl){audioEl=new Audio(AUDIO_SRC);audioEl.loop=true;audioEl.preload="auto";}audioEl.volume=0;var pr=audioEl.play();if(pr&&pr.catch)pr.catch(function(){});clearInterval(audioEl._f);audioEl._f=setInterval(function(){if(!playing){clearInterval(audioEl._f);return;}audioEl.volume=Math.min(.5,audioEl.volume+.02);if(audioEl.volume>=.5)clearInterval(audioEl._f);},100);}
       else if(!ctx){if(!startSynth())return;}
       else{ctx.resume();master.gain.setTargetAtTime(.85,ctx.currentTime,.6);}
       playing=true;setBtn(true);
@@ -418,6 +431,18 @@ var ADDRESS = "Royal Chalet Banquet, Block 12, Gulistan-e-Johar, Karachi, Pakist
     setTimeout(function(){g.style.display="none";},wait+1300);
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-open]"),function(el){el.addEventListener("click",openInvite)});
+
+  /* petals and a soft chime on every tap */
+  var tctx=null;
+  function tickSnd(v){try{if(!tctx)tctx=new (window.AudioContext||window.webkitAudioContext)();if(tctx.state==="suspended")tctx.resume();var t=tctx.currentTime,o=tctx.createOscillator(),g=tctx.createGain(),m=[93,95,98,100][Math.random()*4|0];o.type="sine";o.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.28);o.connect(g);g.connect(tctx.destination);o.start(t);o.stop(t+.32);}catch(e){}}
+  if(!reduce)document.addEventListener("pointerdown",function(e){
+    if(e.target.closest&&e.target.closest("#music"))return;
+    if(opened&&playing)tickSnd(e.target.closest&&e.target.closest("a,button")?.06:.035);
+    for(var i=0;i<9;i++){var p=document.createElement("i"),a=Math.PI*2*i/9+Math.random()*.6,d=34+Math.random()*34;p.className="tp";
+      p.style.left=e.clientX+"px";p.style.top=e.clientY+"px";p.style.setProperty("--x",(Math.cos(a)*d).toFixed(0)+"px");p.style.setProperty("--y",(Math.sin(a)*d-14).toFixed(0)+"px");p.style.setProperty("--r",(Math.random()*540-270).toFixed(0)+"deg");
+      p.style.background="linear-gradient(135deg,var(--fl2),var(--fl1))";if(i%3===0)p.style.background="var(--fl1)";
+      document.body.appendChild(p);setTimeout(function(q){q.remove()}.bind(null,p),1100);}
+  },{passive:true});
 
   /* countdown, calendar, address */
   var t0=new Date(EVENT_START).getTime(),pad=function(n){return String(n).padStart(2,"0")};
